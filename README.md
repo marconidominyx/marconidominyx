@@ -1,58 +1,53 @@
 <div align="center">
 
-# Hi, I'm Khoni
+# Hi, I'm Marc (Khoni)
 
-### **Full-Stack Developer · Mobile App Engineer · Business Operations Specialist**
+### End-to-End Full-Stack & AI Systems Engineer
 
-📍 *Butuan City, Philippines → Remote Worldwide*
+📍 Philippines (UTC+8) · remote worldwide
 
-<p align="center">
-  <em>“I build systems that ship: production web applications, cross-platform mobile apps, automated business pipelines, and Web3 engines.”</em>
-</p>
+I build web and mobile apps end to end, from the first prototype to a live product that real users and paying customers depend on.
 
 </div>
 
 ---
 
-## Tech Stack & Tools
+## Recent work
 
-| Category | Technologies |
-| :--- | :---|
-| **Languages & Core** | `JavaScript` `TypeScript` `Python` `HTML5` `CSS3` |
-| **Frontend & Mobile** | `React` `React Native` `Expo` `Svelte` `Astro` `Three.js` |
-| **Backend & Cloud** | `Node.js` `Express` `Supabase` `PostgreSQL` `Stripe` `Netlify` `Vercel` |
-| **Operations & Tools** | `HubSpot` `GoHighLevel` `Git` `GitHub` |
+My client code is private. Each project has a case study with real screens on [khoni.tech](https://khoni.tech/work/).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native">
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-</p>
+- **[HZen](https://khoni.tech/work/hzen/)**: a wellness platform live on the web, the App Store and Google Play. Svelte 5, React Native/Expo, Node/Express, Supabase, Stripe and RevenueCat, a Gemini help chat, and a home page redesign made with Higgsfield AI. 2,692 automated tests.
+- **[Trusted Neighbors](https://khoni.tech/work/trusted-neighbors/)**: a neighbor-sourced directory for four Austin, TX communities. Astro 5, Supabase, Netlify Functions and Resend, with 502 listings.
+- **[Audiobook upload automation](https://khoni.tech/work/book-upload-automation/)**: a Python tool that cut an audiobook publisher's manual data entry from about 30 minutes per book to about 2, with checks, rollback and verification.
+- **[khoni.tech](https://khoni.tech/)**: my portfolio, built in Astro.
 
----
+## Open source
 
-## How I Work
+I'm starting to contribute to the tools I use every day: Supabase, Svelte, Astro, Expo and Vite. My merged pull requests will show up here.
 
-> *“I'd rather build something slow, clear, and resilient than fast and confusing.”*
+## Stack
 
-Whether designing software architecture or establishing operational workflows, I value clean boundaries, reliable communication, and showing up with consistency. Most of what I know came from staying curious, learning step by step, and holding high standards for the final user experience.
+| Area | Tools |
+| :--- | :--- |
+| **Front end & mobile** | `Svelte` `React Native` `Expo` `Astro` `React` `TypeScript` `JavaScript` |
+| **Back end & data** | `Node.js` `Express` `Supabase` `PostgreSQL` `Python` |
+| **Payments & integrations** | `Stripe` `RevenueCat` `Brevo` `Resend` `HubSpot` |
+| **AI** | `Gemini` `OpenAI` `Claude Code` `MCP` `n8n` `Higgsfield AI` |
+| **Ship & test** | `Vercel` `Netlify` `Playwright` `GitHub Actions` |
 
----
+## How I work
 
-## Connect With Me
+> *"I'd rather build something slow, clear, and resilient than fast and confusing."*
+
+- Working builds you can click through, with clear written updates.
+- Tests and security first: row-level security, least-privilege access, no personal data where it isn't needed.
+- I ask questions early so we don't rebuild later.
+
+## Connect
 
 <div align="center">
 
-| **[Portfolio](https://khoni.tech)** | **[LinkedIn](https://www.linkedin.com/in/marconi-dominyx-asis-07229135a/)** | **[X / Twitter](https://x.com/realkhoni)** | **[Email](mailto:marconidominyx@gmail.com)** |
-| :---: | :---: | :---: | :---: |
-
-<br>
-
-*“You belong. You matter. You make a difference.”*
+| **[Portfolio](https://khoni.tech)** | **[LinkedIn](https://www.linkedin.com/in/marconidominyxasis/)** | **[Upwork](https://www.upwork.com/freelancers/~015238ef2a4957effd)** | **[X](https://x.com/realkhoni)** | **[Email](mailto:marconidominyx@gmail.com)** |
+| :---: | :---: | :---: | :---: | :---: |
 
 </div>
